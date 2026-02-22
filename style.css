@@ -1,0 +1,79 @@
+body{
+    background-color:#F8EDE3;
+    margin: 0;
+}
+header{
+    color:#800000 ;
+    font-family: "DM Serif Display", serif;
+    font-weight: 500;
+    font-style: italic;
+    line-height:.3;
+    text-align: center;
+    background-color:#EDDCC6;
+    width:100%;
+    height: 250px;
+ 
+}
+img{
+    border-radius: 7px;
+}
+nav a {
+    color: #A79277;
+    font-family: "DM Serif Display", serif;
+    font-weight: 600;
+    font-style: italic;
+    text-decoration: none;
+
+  
+}
+h3{
+    color: #a21313;
+    font: size 70px; 
+    border:3px solid #740A03;
+    width: fit-content;
+}
+#aboutme {
+    color:#5c1e27;
+    font-family: "DM Serif Display", serif;
+    font-weight: 600;
+    font-style: italic;
+    margin-left: 15px;
+    line-height: 1.5;
+    font-size: 20px;
+
+}
+#skills{
+    color:#782b35;
+    font-family: "DM Serif Display", serif;
+    font-weight: 600;
+    font-style: italic;
+    margin-left: 15px;
+    line-height: 1.5;
+    font-size: 20px;
+
+
+}
+
+#projects{
+    color:#782b35;
+    font-family: "DM Serif Display", serif;
+    font-weight: 600;
+    font-style: italic;
+    margin-left: 15px;
+    line-height: 1.5;
+    font-size: 20px;
+
+}
+#contact{
+    color:#782b35;
+    font-family: "DM Serif Display", serif;
+    font-weight: 600;
+    font-style: italic;
+    margin-left: 15px;
+    line-height: 1.5;
+    font-size: 20px;
+
+}
+
+
+
